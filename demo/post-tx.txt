@@ -1,0 +1,14 @@
+Enter password.
+(1 int)
+
+
+OK!
+GAS WANTED: 10000000
+GAS USED:   5851046
+HEIGHT:     3
+STORAGE DELTA:  3847 bytes
+STORAGE FEE:    384700ugnot
+TOTAL TX COST:  394700ugnot
+EVENTS:     [{"from":"g1syc5h258zpcwf3dwcc4nn878pszyqxrkrfj9er","to":"g1emmml0ww0w6lngnyec2fhtu6mtqts57pl2e0a8","coins":[{"denom":"ugnot","amount":1000000}]},{"type":"QuestPosted","attrs":[{"key":"id","value":"1"},{"key":"poster","value":"g1syc5h258zpcwf3dwcc4nn878pszyqxrkrfj9er"},{"key":"reward","value":"1000000ugnot"}],"pkg_path":"gno.land/r/g1syc5h258zpcwf3dwcc4nn878pszyqxrkrfj9er/tavernboard"},{"bytes_delta":3847,"fee_delta":{"denom":"ugnot","amount":384700},"pkg_path":"gno.land/r/g1syc5h258zpcwf3dwcc4nn878pszyqxrkrfj9er/tavernboard"}]
+INFO:       
+TX HASH:    DwZBchAxwNZ7sWA7XHfBHEbfvvwTr7XbZwpgib/Fk74=
